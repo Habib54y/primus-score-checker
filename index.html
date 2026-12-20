@@ -8,7 +8,7 @@
 <link rel="icon" href="primus-pfp.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Primus Score Checker — Your Real zkTLS Reputation Score">
-<meta property="og:description" content="Paste any wallet. See your real Primus total score, reputation rank, achievements, records and early bird badge — live from the Primus API. No login. Built by @Novelp99.">
+<meta property="og:description" content="Paste any wallet. See your real Primus total score, official Primus rank, achievements, records and early bird badge — live from the Primus API. No login. Built by @Novelp99.">
 <meta property="og:url" content="https://habib54y.github.io/primus-score-checker/">
 <meta property="og:image" content="https://habib54y.github.io/primus-score-checker/og-thumbnail.jpg">
 <meta property="og:image:width" content="1600">
@@ -118,6 +118,8 @@ button{font-family:inherit;cursor:pointer;border:0}
 .rankbox .r{font-size:46px;font-weight:900;color:var(--orange);letter-spacing:-1.5px;line-height:1}
 .rankbox .t{font-size:11px;font-weight:900;letter-spacing:2.4px;text-transform:uppercase;color:var(--muted);margin-top:6px}
 .rankbox .s{font-size:12.5px;color:var(--cream);margin-top:8px}
+.rankproof{margin-top:16px;background:rgba(253,76,0,.10);border:1px solid rgba(253,76,0,.38);border-radius:16px;padding:13px 15px;font-size:13px;line-height:1.55;color:var(--cream)}
+.rankproof b{color:#fff}.rankproof a{color:var(--orange2,#FFB067);font-weight:800}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
 .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:18px}
 .card .ic{font-size:19px}
@@ -373,7 +375,7 @@ footer{margin-top:36px;padding-top:18px}
   </div>
   <div class="kicker">Prove it. Don't reveal it.</div>
   <h1>Your real <span class="o">Primus score</span>,<br>in one proof.</h1>
-  <p class="sub">Paste any wallet and see its <b>live Primus total score</b> — zkTLS reputation, global rank, extension achievements, attestation records, Web3 activity timeline, Day 1 date, referral link, FHE TVL and early bird status. Straight from the Primus API. <b>No login. No wallet connect.</b></p>
+  <p class="sub">Paste any wallet and see its <b>live Primus total score</b> — zkTLS reputation, the <b>official Primus leaderboard rank</b>, extension achievements, attestation records, Web3 activity timeline, Day 1 date, referral link, FHE TVL and early bird status. Straight from the Primus API. <b>No login. No wallet connect.</b></p>
   <div class="pills">
     <span class="pill"><b>zkTLS</b> verifiable Web2 data</span>
     <span class="pill"><b>zkFHE</b> encrypted compute</span>
@@ -419,14 +421,15 @@ footer{margin-top:36px;padding-top:18px}
       </div>
       <div class="rankbox">
         <div class="r" id="rank">—</div>
-        <div><div class="t">Reputation Rank</div><div class="s" id="rankSub"></div></div>
+        <div><div class="t">Official Primus Rank</div><div class="s" id="rankSub"></div></div>
       </div>
     </div>
+    <p class="rankproof" id="rankProof"></p>
   </div>
 
   <div class="grid">
-    <div class="card hot"><div class="ic">🛡️</div><div class="v" id="rep">0</div><div class="k">zkTLS Reputation</div><div class="d">Attestation score — this is what the leaderboard ranks.</div></div>
-    <div class="card"><div class="ic">🏆</div><div class="v" id="ach">0</div><div class="k">Achievements</div><div class="d">Extension achievement score.</div></div>
+    <div class="card hot"><div class="ic">🛡️</div><div class="v" id="rep">0</div><div class="k">zkTLS Reputation</div><div class="d">Primus leaderboard points (xps) — this score alone decides your official rank.</div></div>
+    <div class="card"><div class="ic">🏆</div><div class="v" id="ach">0</div><div class="k">Achievements</div><div class="d">Extension achievement score. Included in total — it does not move the official rank.</div></div>
     <div class="card"><div class="ic">🧾</div><div class="v" id="records">0</div><div class="k">Proof Records</div><div class="d" id="recordsD">Attestation records on file.</div></div>
     <div class="card"><div class="ic">🔐</div><div class="v" id="fhe">0</div><div class="k">FHE TVL Score</div><div class="d" id="fheD">zkFHE Transform activity.</div></div>
   </div>
@@ -490,10 +493,10 @@ footer{margin-top:36px;padding-top:18px}
     <p class="note">Privacy first — exactly like zkTLS: date and points only. We never show account names, platforms or what any attestation contains. This timeline is your dated zkTLS attestation history; Primus publishes no dated history for extension achievements or FHE, so those totals are shown above instead of being faked into the timeline.</p></div>
   </div>
 
-  <h2>Global reputation leaderboard</h2>
-  <p class="h2sub">Top 10 wallets by zkTLS reputation score, live from Primus — with your position marked. Rank uses reputation only, not total score.</p>
+  <h2>Official Primus leaderboard</h2>
+  <p class="h2sub">The same live Top 10 Participants and “Your Ranking” Primus shows on points.primuslabs.xyz — copied from Primus, never calculated here. Points are zkTLS reputation (xps) only, not total score.</p>
   <div class="panel">
-    <table><thead><tr><th>Rank</th><th>Wallet</th><th class="s">Reputation</th></tr></thead><tbody id="board"></tbody></table>
+    <table><thead><tr><th>Rank</th><th>Wallet</th><th class="s">Points (xps)</th></tr></thead><tbody id="board"></tbody></table>
     <div class="posline" id="posline"></div>
   </div>
 
@@ -521,9 +524,9 @@ footer{margin-top:36px;padding-top:18px}
 <section class="sec">
   <div class="tag">Honesty</div>
   <h2 style="margin-top:6px">Method — real numbers only</h2>
-  <p class="h2sub">Every number on this page is fetched live, in your browser, from Primus's own public points API (<span class="mono">api.padolabs.org</span>): score &amp; breakdown, ranking, referral info, attestation counts and records, and FHE Transform TVL.</p>
+  <p class="h2sub">Every number on this page is fetched live, in your browser, from Primus's own public points API (<span class="mono">api.padolabs.org</span>): score &amp; breakdown, the official ranking field Primus itself displays, referral info, attestation counts and records, and FHE Transform TVL.</p>
   <div class="cards3">
-    <div class="card"><h3>✓ What is real</h3><p>Total points, reputation, achievements, FHE score, records, early bird, rank, top 10, referral code and friend counts, first and latest attestation dates, and the activity timeline — copied exactly from the API response for the address you enter.</p></div>
+    <div class="card"><h3>✓ What is real</h3><p>Total points, reputation, achievements, FHE score, records, early bird, the official rank and Top 10 exactly as Primus returns them, referral code and friend counts, first and latest attestation dates, and the activity timeline — copied exactly from the API response for the address you enter.</p></div>
     <div class="card"><h3>✕ What we never fake</h3><p>No invented points, no estimated airdrop, no token promises. If the API fails we say so — we never show a fake zero. A zero here means Primus really returned zero.</p></div>
     <div class="card"><h3>◎ The one fun label</h3><p>The “level” name (Proof Runner, zk Prover…) is our own unofficial label based only on your total. Primus has not published official tiers, so treat it as fun, not status.</p></div>
   </div>
@@ -533,7 +536,8 @@ footer{margin-top:36px;padding-top:18px}
   <div class="tag">FAQ</div>
   <h2 style="margin-top:6px">Questions, answered straight</h2>
   <details><summary>Is this the official Primus site?</summary><p>No. This is an unofficial community tool built by @Novelp99. The official sites are primuslabs.xyz and points.primuslabs.xyz. The profile picture shown at the top is Primus Labs' official X PFP (@primus_labs); it belongs to Primus Labs and is shown only to identify the project.</p></details>
-  <details><summary>Why is my rank based on a smaller number than my total?</summary><p>Because that is how Primus ranks: the leaderboard uses your zkTLS <b>reputation (attestation) score</b> only. Your total also includes extension achievements and FHE TVL score. We label both separately so nothing is misleading.</p></details>
+  <details><summary>Is this rank the real rank Primus Labs shows?</summary><p>Yes — exactly. We do <b>not</b> calculate it. The big rank is the <b>rank field Primus returns live for your wallet</b>, from the same ranking endpoint the official points.primuslabs.xyz Leaderboard uses for its Top 10 Participants and “Your Ranking” row. Primus has one leaderboard, and it ranks zkTLS reputation points (xps) only.</p></details>
+  <details><summary>My total is much bigger. Why is my rank not better?</summary><p>Because total and rank measure different things at Primus. Your total adds extension achievements and FHE TVL score, but the official leaderboard ignores those and ranks only your zkTLS <b>reputation (attestation) score</b>. Example: 1,855 total with only 30 reputation is ranked by the 30, not the 1,855 — on Primus's own site too. Primus publishes no total-score rank, so we will not invent one. More zkTLS attestation proofs are what move the real rank.</p></details>
   <details><summary>Can you show my Kaito score?</summary><p>No — honestly, nobody outside Kaito can. Kaito's score data is not public, so any site claiming to show your Kaito score is guessing. This page shows your real Primus score, and links you to the Primus Kaito campaign below.</p></details>
   <details><summary>Do I need to connect a wallet or log in?</summary><p>Never. A public address is enough, and everything is read-only. Anyone asking for your seed phrase or private key to “check points” is trying to steal your wallet.</p></details>
   <details><summary>My wallet shows zero. Is it broken?</summary><p>If Primus returns zero reputation, zero achievements and zero records, that wallet simply has no Primus activity yet — or you used a different wallet in the Primus extension. Check the address, then start at Primus Points.</p></details>
@@ -755,9 +759,21 @@ function render(address,rep,ranking,atts,fhe,referral,seq){
   countUp($("records"),records); countUp($("fhe"),fheScore);
   $("donutTotal").textContent=fmt(total);
 
+  /* OFFICIAL RANK, VERBATIM: ranking.mine.rank is the exact field the
+     official points.primuslabs.xyz Leaderboard renders as "Your Ranking"
+     (same /public/reputation/ranking endpoint; its only leaderboard).
+     Never calculated, sorted or estimated here. Primus ranks
+     mine.score (zkTLS reputation, "xps") only -- totalScore, achievements
+     and FHE do not move it, and Primus publishes no total-score rank. */
   const mine=ranking?.mine, rank=mine?.rank?Number(mine.rank):null;
   $("rank").textContent=rank?"#"+fmt(rank):"—";
-  $("rankSub").textContent=rank?fmt(mine.score)+" reputation points":"Ranking unavailable right now";
+  $("rankSub").textContent=rank?fmt(mine.score)+" xps · Primus leaderboard points"
+    :(mine?"No official rank yet · "+fmt(mine.score||0)+" xps":"Ranking unavailable right now");
+  $("rankProof").innerHTML=rank
+    ? `✅ <b>This is your real Primus Labs rank</b> — the exact rank Primus returns for this wallet, same as <a href="https://points.primuslabs.xyz/" target="_blank" rel="noopener">points.primuslabs.xyz</a> Leaderboard → “Your Ranking”. We do not calculate it. Primus ranks <b>${fmt(mine.score)} xps</b> (zkTLS reputation) only: your <b>${fmt(total)}</b> total also includes <b>${fmt(ach)}</b> achievements${fheScore?` and <b>${fmt(fheScore)}</b> FHE`:""}, and those do <b>not</b> move the official rank. More zkTLS proofs do.`
+    :(mine
+      ? `✅ <b>Checked with Primus directly:</b> this wallet has <b>no official leaderboard rank yet</b> because its zkTLS reputation is <b>${fmt(mine.score||0)} xps</b>. Achievements lift the total, but only zkTLS attestation proofs create and move the real Primus rank.`
+      : `Primus's ranking endpoint did not answer just now, so no rank is shown rather than a guessed one. Your scores above are still live. Recheck in a few seconds.`);
 
   const types=atts?atts.length:null;
   $("recordsD").textContent=types?("Across "+types+" task types."):"Attestation records on file.";
@@ -785,7 +801,7 @@ function render(address,rep,ranking,atts,fhe,referral,seq){
   $("bars").innerHTML=parts.map(p=>`
     <div class="bar"><div class="bt"><span>${p.k}</span><b>${fmt(p.v)} <span style="color:var(--muted);font-weight:600">· ${total?Math.round(p.v/total*100):0}%</span></b></div>
     <div class="track"><div class="fill" data-w="${Math.round(p.v/max*100)}" style="background:${p.c}"></div></div></div>`).join("")+
-    `<p class="note">Reputation decides your rank. Achievements and FHE activity lift your total. All three come straight from Primus's own breakdown.</p>`;
+    `<p class="note">Only zkTLS reputation (xps) decides the official Primus rank. Achievements and FHE lift your total, not your rank. All three come straight from Primus's own breakdown.</p>`;
   requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll(".fill").forEach(f=>f.style.width=f.dataset.w+"%"),60));
 
   /* proof wall */
@@ -807,13 +823,13 @@ function render(address,rep,ranking,atts,fhe,referral,seq){
   if(top.length&&rank){
     const tenth=top[top.length-1];
     $("posline").innerHTML=inTop
-      ? `🔥 This wallet is <b>in the global top 10</b> by zkTLS reputation. Elite proof energy.`
-      : `You are <b>#${fmt(rank)}</b> with <b>${fmt(reputation)}</b> reputation. The top-10 door currently sits at <b>${fmt(tenth.score)}</b> — that's <b>${fmt(Math.max(0,Number(tenth.score)-reputation+1))} more reputation points</b> to break in. Every zkTLS task counts.`;
-  }else $("posline").textContent="Rank position will appear here when the Primus ranking endpoint answers.";
+      ? `🔥 This wallet is <b>in Primus's official Top 10</b> by zkTLS reputation. Elite proof energy.`
+      : `You are <b>#${fmt(rank)}</b> with <b>${fmt(reputation)}</b> xps. The top-10 door currently sits at <b>${fmt(tenth.score)}</b> — that's <b>${fmt(Math.max(0,Number(tenth.score)-reputation+1))} more xps</b> to break in. Every zkTLS task counts.`;
+  }else $("posline").textContent=mine?"No official Primus rank yet for this wallet — zkTLS attestation proofs are what create it.":"Rank position will appear here when the Primus ranking endpoint answers.";
 
   /* share */
   const url=location.origin+location.pathname+"?address="+address;
-  const text=`My real @primus_labs score 🧡\n\n⭐ Total: ${fmt(total)}${rank?`\n🏅 Reputation rank: #${fmt(rank)}`:""}\n🛡️ zkTLS reputation: ${fmt(reputation)}\n🏆 Achievements: ${fmt(ach)}\n🧾 Proof records: ${fmt(records)}${rep.earlyBird?"\n🐦 Early bird":""}\n\nProve it. Don't reveal it. Check yours — no login, built by @Novelp99 👇`;
+  const text=`My real @primus_labs score 🧡\n\n⭐ Total: ${fmt(total)}${rank?`\n🏅 Official Primus rank: #${fmt(rank)}`:""}\n🛡️ zkTLS reputation: ${fmt(reputation)}\n🏆 Achievements: ${fmt(ach)}\n🧾 Proof records: ${fmt(records)}${rep.earlyBird?"\n🐦 Early bird":""}\n\nProve it. Don't reveal it. Check yours — no login, built by @Novelp99 👇`;
   $("postX").href="https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url);
   $("copyLink").onclick=async()=>{
     try{await navigator.clipboard.writeText(url);$("shareNote").textContent="✓ Link copied — it opens straight on this wallet's live score."}
@@ -850,7 +866,7 @@ $("dlCard").onclick=()=>{
     x.fillStyle="#FFB067";x.font="900 19px system-ui,sans-serif";x.fillText("T O T A L   P R I M U S   S C O R E",72,232);
     x.fillStyle="#fff";x.font="900 150px system-ui,sans-serif";x.fillText(fmt(current.total),64,372);
     x.fillStyle="#FD4C00";x.font="900 30px system-ui,sans-serif";
-    x.fillText((current.rank?"Rank #"+fmt(current.rank)+"   ·   ":"")+levelFor(current.total)+(current.early?"   ·   Early Bird":""),72,428);
+    x.fillText((current.rank?"Official Primus rank #"+fmt(current.rank)+"   ·   ":"")+levelFor(current.total)+(current.early?"   ·   Early Bird":""),72,428);
     const stats=[["zkTLS reputation",current.reputation],["Achievements",current.ach],["Proof records",current.records],["FHE TVL score",current.fheScore]];
     stats.forEach(([k,v],i)=>{
       const px=70+i*272;
