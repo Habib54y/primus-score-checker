@@ -271,6 +271,13 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
 .linkpills a.hot{background:var(--orange);border-color:var(--orange);color:#fff}
 footer{margin-top:36px;padding-top:18px}
 @media(max-width:560px){.builder-card .mascot{height:104px}.builder-card h2{font-size:17px}}
+.ceo-card{display:flex;align-items:center;gap:13px;margin-top:10px;text-align:left;border-radius:20px;padding:13px 15px;
+ border:1px solid rgba(253,76,0,.5);background:radial-gradient(300px 150px at 0% 50%,rgba(253,76,0,.26),transparent 70%),linear-gradient(140deg,#201612,#14100d)}
+.ceo-card img{width:62px;height:62px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2px solid var(--orange);box-shadow:0 10px 24px rgba(253,76,0,.4)}
+.ceo-card h2{margin:1px 0 1px;font-size:17px;line-height:1.15}
+.ceo-card p{color:var(--muted);font-size:12px;margin:0}
+.ceo-card a{margin-left:auto;flex:0 0 auto;font-size:12.5px;font-weight:800;padding:8px 12px;border-radius:999px;color:#fff;background:var(--orange);white-space:nowrap}
+@media(max-width:480px){.ceo-card{gap:10px;padding:11px 12px}.ceo-card img{width:52px;height:52px}.ceo-card h2{font-size:15.5px}.ceo-card p{font-size:11.5px}.ceo-card a{font-size:11.5px;padding:7px 10px}}
 /* $PRIM community hype — 3D movement, no official date claimed */
 .tge-hype{position:relative;overflow:hidden;isolation:isolate;margin:14px auto 2px;max-width:760px;
   border:1px solid rgba(253,76,0,.7);border-radius:26px;padding:20px 18px 16px;text-align:center;
@@ -559,8 +566,13 @@ footer{margin-top:36px;padding-top:18px}
       </div>
     </div>
   </div>
+  <div class="ceo-card">
+    <img src="ceo.jpg" alt="Xiang Xie, co-founder and CEO of Primus Labs">
+    <div><div class="tag">Co-founder &amp; CEO</div><h2>Xiang Xie 🧡</h2><p>Cryptography PhD · zkTLS &amp; zkFHE</p></div>
+    <a href="https://x.com/xxiang_xie" target="_blank" rel="noopener">𝕏 @xxiang_xie</a>
+  </div>
   <div class="fine">
-    <p><b>Unofficial community tool.</b> Not affiliated with, endorsed by, or operated by Primus Labs or Kaito. The Primus name and the official X profile picture (@primus_labs) belong to Primus Labs. Scores are read live from Primus's public points API and can change or be corrected by Primus at any time.</p>
+    <p><b>Unofficial community tool.</b> Not affiliated with, endorsed by, or operated by Primus Labs or Kaito. The Primus name and the official X profile picture (@primus_labs) belong to Primus Labs. CEO photo: public Xiang Xie portrait via CryptoRank's Primus Labs page. Scores are read live from Primus's public points API and can change or be corrected by Primus at any time.</p>
     <p>No wallet connect · no login · no seed phrase · no airdrop or token promises. Prove it. Don't reveal it. 🧡</p>
   </div>
 </footer>
