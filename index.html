@@ -239,6 +239,91 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
 .flinks a span{margin-left:auto;font-size:11.5px;font-weight:600;opacity:.75;text-align:right}
 @media(max-width:820px){.footer-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.brand b{font-size:14.5px}.brand span{font-size:8.5px;letter-spacing:1.4px;white-space:nowrap}.chip{font-size:11.5px;padding:8px 11px}header img{width:40px;height:40px}}
+.journey{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.jcard{border-radius:22px;padding:22px;border:1px solid rgba(253,76,0,.5);background:radial-gradient(340px 200px at 100% 0%,rgba(253,76,0,.28),transparent 68%),linear-gradient(160deg,#201612,#14100d)}
+.jcard .big{font-size:clamp(22px,6vw,30px);font-weight:900;letter-spacing:-.6px;margin:6px 0 2px}
+.jcard .k{font-size:11px;font-weight:900;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)}
+.jrows{margin-top:12px}
+.jrows div{display:flex;gap:10px;justify-content:space-between;font-size:13.5px;padding:7px 0;border-top:1px solid var(--line);color:var(--cream)}
+.jrows b{color:#fff;text-align:right;white-space:nowrap}
+.reflink{margin-top:12px;background:#0c0a09;border:1px solid var(--line);border-radius:13px;padding:12px 13px;font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--gold);word-break:break-all}
+.timeline{margin-top:4px}
+.act{display:flex;gap:13px;align-items:flex-start;padding:12px 4px;border-top:1px solid var(--line)}
+.act:first-child{border-top:0}
+.act .dot{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(253,76,0,.16);border:1px solid rgba(253,76,0,.55);font-size:15px}
+.act .t{font-weight:800;font-size:14.5px}
+.act .w{font-size:12.5px;color:var(--muted)}
+.act .pts{margin-left:auto;font-weight:900;color:var(--orange);white-space:nowrap;font-size:14.5px}
+@media(max-width:820px){.journey{grid-template-columns:1fr}}
+.footer-grid{margin-top:14px;gap:10px}
+.builder-card{border-radius:20px;padding:4px 16px 0 8px;gap:12px}
+.builder-card .mascot{height:118px}
+.builder-card h2{font-size:19px;margin:3px 0 2px}
+.builder-card p{font-size:12.5px}
+.builder-card .share{margin:9px 0 12px;gap:7px}
+.builder-card .btn{padding:8px 12px;font-size:12px;border-radius:10px}
+.primus-side{border-radius:20px;padding:15px}
+.primus-side .ph img{width:34px;height:34px}
+.primus-side h2{font-size:17px}
+.primus-side p{font-size:12px;margin-bottom:9px}
+.linkpills{display:flex;flex-wrap:wrap;gap:7px}
+.linkpills a{font-size:12.5px;font-weight:800;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--cream);background:rgba(239,228,210,.05)}
+.linkpills a.hot{background:var(--orange);border-color:var(--orange);color:#fff}
+footer{margin-top:36px;padding-top:18px}
+@media(max-width:560px){.builder-card .mascot{height:104px}.builder-card h2{font-size:17px}}
+/* $PRIM community hype — 3D movement, no official date claimed */
+.tge-hype{position:relative;overflow:hidden;isolation:isolate;margin:14px auto 2px;max-width:760px;
+  border:1px solid rgba(253,76,0,.7);border-radius:26px;padding:20px 18px 16px;text-align:center;
+  background:radial-gradient(460px 210px at 50% -35%,rgba(253,76,0,.62),transparent 70%),
+  radial-gradient(240px 160px at 0% 115%,rgba(255,176,103,.20),transparent 70%),
+  linear-gradient(145deg,#2a170d,#15100d 58%,#1d110a);
+  box-shadow:0 24px 60px rgba(0,0,0,.52),inset 0 1px 0 rgba(255,196,160,.28),inset 0 -18px 34px rgba(253,76,0,.10);
+  perspective:1000px}
+.tge-hype::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.55;
+  background-image:linear-gradient(rgba(239,228,210,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(239,228,210,.055) 1px,transparent 1px);
+  background-size:30px 30px;mask-image:radial-gradient(ellipse 82% 100% at 50% 45%,#000 25%,transparent 100%)}
+.tge-hype::after{content:"";position:absolute;top:-45%;bottom:-45%;left:-35%;width:28%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.24),transparent);transform:skewX(-18deg);
+  animation:tgeShine 4.8s ease-in-out infinite}
+@keyframes tgeShine{0%,58%{left:-35%}82%,100%{left:112%}}
+.tge-3d{position:relative;z-index:1;transform-style:preserve-3d;animation:tgeTilt 6.5s ease-in-out infinite;will-change:transform}
+@keyframes tgeTilt{0%,100%{transform:rotateX(5deg) rotateY(-7deg) translateY(0)}
+  25%{transform:rotateX(-2deg) rotateY(2deg) translateY(-5px)}
+  50%{transform:rotateX(4deg) rotateY(7deg) translateY(-8px)}
+  75%{transform:rotateX(-3deg) rotateY(-2deg) translateY(-4px)}}
+.tge-eyebrow{font-size:10.5px;font-weight:900;letter-spacing:3px;text-transform:uppercase;color:#FFC9A6;transform:translateZ(24px)}
+.tge-eyebrow i{display:inline-block;width:7px;height:7px;margin:0 7px 1px;border-radius:50%;background:var(--orange);
+  box-shadow:0 0 13px 4px rgba(253,76,0,.85);animation:pulse 2.2s ease-in-out infinite}
+.tge-title{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 12px;margin:3px 0 5px;
+  font-size:clamp(34px,8.6vw,60px);line-height:1.04;font-weight:950;letter-spacing:-1.6px;transform-style:preserve-3d}
+.tge-prim{display:inline-block;transform:translateZ(58px);
+  background:linear-gradient(180deg,#FFF3E4 0%,#FFC08A 28%,#FF7A2E 55%,#FD4C00 74%,#A52E00 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 0 #8f2800) drop-shadow(0 4px 0 #6f1e00) drop-shadow(0 7px 0 #4c1400) drop-shadow(0 14px 18px rgba(253,76,0,.38))}
+.tge-coming{display:inline-block;color:#FFF7ED;transform:translateZ(38px);
+  text-shadow:0 1px 0 #d8bfa5,0 2px 0 #b9906e,0 3px 0 #8b5b39,0 5px 0 #5d351b,0 12px 20px rgba(0,0,0,.58)}
+.tge-coming em{font-style:normal;color:var(--orange)}
+.tge-dot{color:var(--orange);font-size:.55em;transform:translateZ(46px);text-shadow:0 0 16px rgba(253,76,0,.95)}
+.tge-note{position:relative;z-index:1;max-width:620px;margin:5px auto 0;font-size:12px;line-height:1.45;color:var(--cream);opacity:.86}
+.tge-note b{color:#fff}.tge-note a{font-weight:800;white-space:nowrap}
+.tge-coin{position:absolute;z-index:0;width:54px;height:54px;border-radius:50%;opacity:.92;pointer-events:none;
+  box-shadow:0 0 0 2px rgba(255,196,160,.65),0 0 0 5px #B93300,0 16px 28px rgba(0,0,0,.5);transform-style:preserve-3d}
+.tge-coin img{width:100%;height:100%;display:block;border-radius:50%}
+.tge-coin.left{left:16px;top:34px;animation:tgeCoinL 6.5s ease-in-out infinite}
+.tge-coin.right{right:16px;top:34px;animation:tgeCoinR 6.5s ease-in-out infinite}
+@keyframes tgeCoinL{0%,100%{transform:translateY(4px) rotateY(-38deg) rotateX(8deg)}50%{transform:translateY(-9px) rotateY(28deg) rotateX(-5deg)}}
+@keyframes tgeCoinR{0%,100%{transform:translateY(-7px) rotateY(34deg) rotateX(-6deg)}50%{transform:translateY(6px) rotateY(-30deg) rotateX(7deg)}}
+.tge-orbit{position:absolute;left:50%;top:52%;width:520px;max-width:92%;height:104px;z-index:-1;pointer-events:none;
+  border:1px dashed rgba(255,176,103,.38);border-radius:50%;transform:translate(-50%,-50%) rotateX(68deg) rotateZ(-5deg)}
+@media(max-width:560px){
+  .tge-hype{margin-top:10px;padding:17px 12px 14px;border-radius:22px}
+  .tge-title{gap:0 8px;letter-spacing:-1.1px}
+  .tge-dot{display:none}
+  .tge-coin{width:36px;height:36px;opacity:.72}
+  .tge-coin.left{left:7px;top:42px}.tge-coin.right{right:7px;top:42px}
+  .tge-eyebrow{font-size:9.5px;letter-spacing:2.2px}
+  .tge-note{font-size:11.5px;padding:0 4px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -249,11 +334,18 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
 <header>
   <img src="primus-pfp.png" alt="Primus Labs official X profile picture">
   <div class="brand"><b>Primus Score Checker</b><span>zkTLS · Reputation · Proof</span></div>
-  <div class="hright">
-    <a class="chip" href="https://primuslabs.xyz/" target="_blank" rel="noopener">primuslabs.xyz</a>
-    <a class="chip hot" href="https://s.kaito.ai/G1XMQNj" target="_blank" rel="noopener">Kaito Campaign ↗</a>
-  </div>
 </header>
+
+<section class="tge-hype" aria-label="$PRIM TGE coming? Community hype. No official TGE date has been announced yet.">
+  <div class="tge-orbit" aria-hidden="true"></div>
+  <div class="tge-coin left" aria-hidden="true"><img src="primus-pfp.png" alt=""></div>
+  <div class="tge-coin right" aria-hidden="true"><img src="primus-pfp.png" alt=""></div>
+  <div class="tge-3d">
+    <div class="tge-eyebrow">Community hype <i></i> Pre-TGE</div>
+    <div class="tge-title"><span class="tge-prim">$PRIM</span><span class="tge-dot">●</span><span class="tge-coming">TGE Coming<em>?</em></span></div>
+  </div>
+  <p class="tge-note"><b>PRIM is named in Primus's Kaito campaign</b> — but Primus has <b>not announced an official TGE date yet</b>. No date or promise here; follow <a href="https://x.com/primus_labs" target="_blank" rel="noopener">@primus_labs</a> for the real announcement. 🧡</p>
+</section>
 
 <section class="hero">
   <div class="rings" aria-hidden="true">
@@ -272,7 +364,7 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
   </div>
   <div class="kicker">Prove it. Don't reveal it.</div>
   <h1>Your real <span class="o">Primus score</span>,<br>in one proof.</h1>
-  <p class="sub">Paste any wallet and see its <b>live Primus total score</b> — zkTLS reputation, global rank, extension achievements, attestation records, FHE TVL and early bird status. Straight from the Primus API. <b>No login. No wallet connect.</b></p>
+  <p class="sub">Paste any wallet and see its <b>live Primus total score</b> — zkTLS reputation, global rank, extension achievements, attestation records, Web3 activity timeline, Day 1 date, referral link, FHE TVL and early bird status. Straight from the Primus API. <b>No login. No wallet connect.</b></p>
   <div class="pills">
     <span class="pill"><b>zkTLS</b> verifiable Web2 data</span>
     <span class="pill"><b>zkFHE</b> encrypted compute</span>
@@ -300,10 +392,7 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
   <img src="primus-pfp.png" alt="" style="border-radius:50%">
   <h2>No Primus score found yet</h2>
   <p id="emptyText">This wallet has no Primus reputation, achievements or attestation records in the Primus API right now. That is a real zero — not an error. Your first proof is one task away.</p>
-  <div class="share" style="justify-content:center">
-    <a class="btn primary" href="https://points.primuslabs.xyz/home" target="_blank" rel="noopener">Start earning on Primus Points ↗</a>
-    <a class="btn" href="https://s.kaito.ai/G1XMQNj" target="_blank" rel="noopener">Primus on Kaito ↗</a>
-  </div>
+  <p class="note">Official Primus and Kaito links are in one place at the bottom of this page.</p>
 </section>
 
 <main id="dash">
@@ -333,6 +422,33 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
     <div class="card"><div class="ic">🔐</div><div class="v" id="fhe">0</div><div class="k">FHE TVL Score</div><div class="d" id="fheD">zkFHE Transform activity.</div></div>
   </div>
 
+  <div class="journey">
+    <div class="jcard">
+      <div class="k">🌱 Day 1 · First Primus activity</div>
+      <div class="big" id="day1">Loading…</div>
+      <div class="jrows">
+        <div><span>Days since first proof</span><b id="journeyDays">…</b></div>
+        <div><span>Latest activity</span><b id="latestAct">…</b></div>
+        <div><span>Proof records · task types</span><b id="journeyRecords">…</b></div>
+      </div>
+      <p class="note">Primus does not publish an account signup date. Day 1 here is the <b>earliest attestation record</b> in the Primus API for this wallet — real, not guessed.</p>
+    </div>
+    <div class="jcard">
+      <div class="k">🧡 Your Primus referral</div>
+      <div class="big" id="refCode">Loading…</div>
+      <div class="reflink" id="refLink">Reading your referral link from Primus…</div>
+      <div class="jrows">
+        <div><span>Friends signed up</span><b id="refSignups">…</b></div>
+        <div><span>Friends participated</span><b id="refParts">…</b></div>
+      </div>
+      <div class="share">
+        <button class="btn primary" id="copyRef">🔗 Copy my ref link</button>
+        <a class="btn" id="openRef" target="_blank" rel="noopener">Open my link ↗</a>
+      </div>
+      <p class="note" id="refNote">Code returned live by Primus for this exact wallet. Never invented.</p>
+    </div>
+  </div>
+
   <h2>Where your score comes from</h2>
   <p class="h2sub">The exact breakdown Primus returns for this wallet — nothing estimated, nothing padded.</p>
   <div class="two">
@@ -356,6 +472,13 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
     <p class="h2sub" id="tasksSub"></p>
     <div class="panel"><div class="tasks" id="tasks"></div>
     <p class="note">Privacy first — exactly like zkTLS: we show counts per task type only, never what any attestation contains.</p></div>
+  </div>
+
+  <div id="actsSec">
+    <h2>Your Primus Web3 activities</h2>
+    <p class="h2sub" id="actsSub">Loading your zkTLS activity timeline from Primus…</p>
+    <div class="panel"><div class="timeline" id="acts"></div>
+    <p class="note">Privacy first — exactly like zkTLS: date and points only. We never show account names, platforms or what any attestation contains. This timeline is your dated zkTLS attestation history; Primus publishes no dated history for extension achievements or FHE, so those totals are shown above instead of being faked into the timeline.</p></div>
   </div>
 
   <h2>Global reputation leaderboard</h2>
@@ -389,9 +512,9 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
 <section class="sec">
   <div class="tag">Honesty</div>
   <h2 style="margin-top:6px">Method — real numbers only</h2>
-  <p class="h2sub">Every number on this page is fetched live, in your browser, from Primus's own public points API (<span class="mono">api.padolabs.org</span>): score &amp; breakdown, ranking, attestation counts and FHE Transform TVL, all in parallel.</p>
+  <p class="h2sub">Every number on this page is fetched live, in your browser, from Primus's own public points API (<span class="mono">api.padolabs.org</span>): score &amp; breakdown, ranking, referral info, attestation counts and records, and FHE Transform TVL.</p>
   <div class="cards3">
-    <div class="card"><h3>✓ What is real</h3><p>Total, reputation, achievements, FHE score, records, early bird, rank and the top 10 — copied exactly from the API response for the address you enter.</p></div>
+    <div class="card"><h3>✓ What is real</h3><p>Total points, reputation, achievements, FHE score, records, early bird, rank, top 10, referral code and friend counts, first and latest attestation dates, and the activity timeline — copied exactly from the API response for the address you enter.</p></div>
     <div class="card"><h3>✕ What we never fake</h3><p>No invented points, no estimated airdrop, no token promises. If the API fails we say so — we never show a fake zero. A zero here means Primus really returned zero.</p></div>
     <div class="card"><h3>◎ The one fun label</h3><p>The “level” name (Proof Runner, zk Prover…) is our own unofficial label based only on your total. Primus has not published official tiers, so treat it as fun, not status.</p></div>
   </div>
@@ -400,36 +523,12 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
 <section class="sec">
   <div class="tag">FAQ</div>
   <h2 style="margin-top:6px">Questions, answered straight</h2>
-  <details><summary>Is this the official Primus site?</summary><p>No. This is an unofficial community tool built by <a href="https://x.com/Novelp99" target="_blank" rel="noopener">@Novelp99</a>. The official sites are <a href="https://primuslabs.xyz/" target="_blank" rel="noopener">primuslabs.xyz</a> and <a href="https://points.primuslabs.xyz/home" target="_blank" rel="noopener">points.primuslabs.xyz</a>. The profile picture shown at the top is Primus Labs' official X PFP (@primus_labs); it belongs to Primus Labs and is shown only to identify the project.</p></details>
+  <details><summary>Is this the official Primus site?</summary><p>No. This is an unofficial community tool built by @Novelp99. The official sites are primuslabs.xyz and points.primuslabs.xyz. The profile picture shown at the top is Primus Labs' official X PFP (@primus_labs); it belongs to Primus Labs and is shown only to identify the project.</p></details>
   <details><summary>Why is my rank based on a smaller number than my total?</summary><p>Because that is how Primus ranks: the leaderboard uses your zkTLS <b>reputation (attestation) score</b> only. Your total also includes extension achievements and FHE TVL score. We label both separately so nothing is misleading.</p></details>
   <details><summary>Can you show my Kaito score?</summary><p>No — honestly, nobody outside Kaito can. Kaito's score data is not public, so any site claiming to show your Kaito score is guessing. This page shows your real Primus score, and links you to the Primus Kaito campaign below.</p></details>
   <details><summary>Do I need to connect a wallet or log in?</summary><p>Never. A public address is enough, and everything is read-only. Anyone asking for your seed phrase or private key to “check points” is trying to steal your wallet.</p></details>
-  <details><summary>My wallet shows zero. Is it broken?</summary><p>If Primus returns zero reputation, zero achievements and zero records, that wallet simply has no Primus activity yet — or you used a different wallet in the Primus extension. Check the address, then start at <a href="https://points.primuslabs.xyz/home" target="_blank" rel="noopener">Primus Points</a>.</p></details>
-  <details><summary>Does a high score guarantee rewards?</summary><p>No promise is made here. Points, campaigns and any future rewards are decided only by Primus Labs. Always check <a href="https://x.com/primus_labs" target="_blank" rel="noopener">@primus_labs</a> for official rules and dates.</p></details>
-</section>
-
-<section class="sec">
-  <div class="tag">Official</div>
-  <h2 style="margin-top:6px">Primus Labs links</h2>
-  <p class="h2sub">Only verified official destinations.</p>
-  <div class="links">
-    <a href="https://x.com/primus_labs" target="_blank" rel="noopener">𝕏 @primus_labs<span>x.com/primus_labs</span></a>
-    <a href="https://primuslabs.xyz/" target="_blank" rel="noopener">🌐 Website<span>primuslabs.xyz</span></a>
-    <a href="https://points.primuslabs.xyz/home" target="_blank" rel="noopener">⭐ Primus Points<span>points.primuslabs.xyz</span></a>
-    <a href="https://app.primuslabs.xyz/" target="_blank" rel="noopener">🚀 App<span>app.primuslabs.xyz</span></a>
-    <a href="https://docs.primuslabs.xyz/" target="_blank" rel="noopener">📚 Docs<span>docs.primuslabs.xyz</span></a>
-    <a href="https://discord.com/invite/pdrNxRrApX" target="_blank" rel="noopener">💬 Discord<span>discord.com/invite/pdrNxRrApX</span></a>
-    <a href="https://github.com/primus-labs" target="_blank" rel="noopener">⌨️ GitHub<span>github.com/primus-labs</span></a>
-    <a href="https://s.kaito.ai/G1XMQNj" target="_blank" rel="noopener">🎯 Kaito Campaign<span>s.kaito.ai/G1XMQNj</span></a>
-  </div>
-</section>
-
-<section class="kaito">
-  <img src="primus-pfp.png" alt="Primus Labs official X profile picture" style="border-radius:50%">
-  <h2>Primus Labs × Kaito</h2>
-  <p>Checked your score? Now grow it. Join the Primus Labs Kaito campaign, complete zkTLS tasks, build real reputation — then come back and watch this number move.</p>
-  <a class="btn primary" href="https://s.kaito.ai/G1XMQNj" target="_blank" rel="noopener" style="font-size:16px;padding:16px 26px">Open the Primus Kaito campaign →</a>
-  <p class="note" style="margin-top:14px">Campaign rules, dates and any rewards are set by Primus Labs and Kaito — always confirm on official channels.</p>
+  <details><summary>My wallet shows zero. Is it broken?</summary><p>If Primus returns zero reputation, zero achievements and zero records, that wallet simply has no Primus activity yet — or you used a different wallet in the Primus extension. Check the address, then start at Primus Points.</p></details>
+  <details><summary>Does a high score guarantee rewards?</summary><p>No promise is made here. Points, campaigns and any future rewards are decided only by Primus Labs. Always check @primus_labs for official rules and dates.</p></details>
 </section>
 
 <footer>
@@ -439,20 +538,24 @@ footer{margin-top:50px;text-align:center;border-top:1px solid var(--line);paddin
       <div>
         <div class="tag">Built by</div>
         <h2>@Novelp99 🧡</h2>
-        <p>Community builder. Real data, honest numbers, no fake points — tools made for the people actually using the chain.</p>
+        <p>Real data. Honest numbers. No fake points.</p>
         <div class="share">
-          <a class="btn primary" href="https://x.com/Novelp99" target="_blank" rel="noopener">𝕏 Follow @Novelp99</a>
-          <a class="btn" href="https://t.me/Airdroptechbd" target="_blank" rel="noopener">✈️ Telegram @Airdroptechbd</a>
+          <a class="btn primary" href="https://x.com/Novelp99" target="_blank" rel="noopener">𝕏 @Novelp99</a>
+          <a class="btn" href="https://t.me/Airdroptechbd" target="_blank" rel="noopener">✈️ @Airdroptechbd</a>
         </div>
       </div>
     </div>
     <div class="primus-side">
       <div class="ph"><img src="primus-pfp.png" alt="Primus Labs official X profile picture"><div><div class="tag">Official</div><h2>Primus Labs</h2></div></div>
-      <p>Campaign, website and official X — straight from the source.</p>
-      <div class="flinks">
-        <a class="hot" href="https://s.kaito.ai/G1XMQNj" target="_blank" rel="noopener">🎯 Kaito Campaign <span>s.kaito.ai/G1XMQNj ↗</span></a>
-        <a href="https://app.primuslabs.xyz?ref=ZCEZIRP" target="_blank" rel="noopener">🌐 Primus App / Website <span>app.primuslabs.xyz ↗</span></a>
-        <a href="https://x.com/primus_labs" target="_blank" rel="noopener">𝕏 Primus Twitter <span>@primus_labs ↗</span></a>
+      <p>All official links, one place.</p>
+      <div class="linkpills">
+        <a class="hot" href="https://s.kaito.ai/G1XMQNj" target="_blank" rel="noopener">🎯 Kaito Campaign</a>
+        <a href="https://app.primuslabs.xyz?ref=ZCEZIRP" target="_blank" rel="noopener">⭐ Primus Points / App</a>
+        <a href="https://primuslabs.xyz/" target="_blank" rel="noopener">🌐 Website</a>
+        <a href="https://x.com/primus_labs" target="_blank" rel="noopener">𝕏 @primus_labs</a>
+        <a href="https://docs.primuslabs.xyz/" target="_blank" rel="noopener">📚 Docs</a>
+        <a href="https://discord.com/invite/pdrNxRrApX" target="_blank" rel="noopener">💬 Discord</a>
+        <a href="https://github.com/primus-labs" target="_blank" rel="noopener">⌨️ GitHub</a>
       </div>
     </div>
   </div>
@@ -470,7 +573,7 @@ const DEMO="0x8fD4a2Cb7C8aE25965C637f39385F6E9DE7D7f1E";
 const $=id=>document.getElementById(id);
 const fmt=n=>Number(n||0).toLocaleString("en-US");
 const short=a=>a?a.slice(0,6)+"…"+a.slice(-4):"—";
-let current=null;
+let current=null, checkSeq=0;
 
 /* calm proof nodes */
 (()=>{const f=$("field");for(let i=0;i<26;i++){const s=document.createElement("span");s.className="node";
@@ -511,19 +614,22 @@ async function check(raw){
   $("loading").classList.add("on");$("dash").classList.remove("on");$("empty").classList.remove("on");
   const q="?address="+encodeURIComponent(address);
   try{
-    const [repR,rankR,attR,fheR]=await Promise.allSettled([
+    const seq=++checkSeq;
+    const [repR,rankR,attR,fheR,refR]=await Promise.allSettled([
       getJSON("/public/reputation/myReputation"+q),
       getJSON("/public/reputation/ranking"+q),
       getJSON("/public/reputation/myReputation/attestationsSize"+q),
-      getJSON("/public/reputation/activities/fhe-transform/tvl"+q)
+      getJSON("/public/reputation/activities/fhe-transform/tvl"+q),
+      getJSON("/public/reputation/myReferralInfo"+q)
     ]);
     if(repR.status!=="fulfilled")throw repR.reason;
     const rep=repR.value;
     const ranking=rankR.status==="fulfilled"?rankR.value:null;
     const atts=attR.status==="fulfilled"&&Array.isArray(attR.value)?attR.value:null;
     const fhe=fheR.status==="fulfilled"?fheR.value:null;
+    const referral=refR.status==="fulfilled"?refR.value:null;
     history.replaceState(null,"","?address="+address);
-    render(address,rep,ranking,atts,fhe);
+    render(address,rep,ranking,atts,fhe,referral,seq);
   }catch(e){
     showErr("Primus's API didn't answer just now ("+(e.name==="AbortError"?"timed out":e.message)+"). Your score is safe — this is a connection problem, not a zero. Wait a few seconds and try again.");
   }finally{
@@ -531,7 +637,82 @@ async function check(raw){
   }
 }
 
-function render(address,rep,ranking,atts,fhe){
+function fmtDate(ms){return new Date(ms).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
+function fmtWhen(ms){return new Date(ms).toLocaleString("en-GB",{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"})}
+
+/* Referral: only what Primus returns for this wallet */
+function renderReferral(referral){
+  const code=referral&&typeof referral.referralCode==="string"&&/^[A-Za-z0-9_-]{3,32}$/.test(referral.referralCode)?referral.referralCode:null;
+  if(!code){
+    $("refCode").textContent="Unavailable";
+    $("refLink").textContent="Primus did not return a referral code for this wallet right now — we will not invent one.";
+    $("refSignups").textContent="—";$("refParts").textContent="—";
+    $("copyRef").disabled=true;$("openRef").href="https://app.primuslabs.xyz/";
+    return;
+  }
+  const link="https://app.primuslabs.xyz?ref="+encodeURIComponent(code);
+  $("refCode").textContent=code;
+  $("refLink").textContent=link;
+  $("refSignups").textContent=fmt(referral.signUpCount);
+  $("refParts").textContent=fmt(referral.participateCount);
+  $("copyRef").disabled=false;$("openRef").href=link;
+  $("copyRef").onclick=async()=>{
+    try{await navigator.clipboard.writeText(link);$("refNote").textContent="✓ Referral link copied. Same code also works on points.primuslabs.xyz?ref="+code}
+    catch{$("refNote").textContent=link}
+  };
+}
+
+/* Dated zkTLS activities. Records are per task type, newest first.
+   Per type we read the newest 20 (enough to build an exact global latest-20)
+   plus the last page when a type has more, so Day 1 is the true earliest.
+   Account names / platforms / attestation contents are never rendered. */
+async function loadActivities(address,atts,records,seq){
+  const fail=t=>{if(seq!==checkSeq)return;$("day1").textContent="Unavailable";$("journeyDays").textContent="—";
+    $("latestAct").textContent="—";$("actsSub").textContent=t;$("acts").innerHTML="";};
+  $("journeyRecords").textContent=fmt(records)+(atts?" · "+atts.length:"");
+  if(!atts){fail("The Primus records endpoint did not answer just now — your score above is still live and exact.");return}
+  if(!atts.length){fail("No dated attestation records are published for this wallet.");return}
+  const PAGE=20, jobs=[];
+  atts.forEach(a=>{
+    if(!a.templateId||!(Number(a.size)>0))return;
+    jobs.push({t:a.templateId,page:1});
+    const last=Math.ceil(Number(a.size)/PAGE);
+    if(last>1)jobs.push({t:a.templateId,page:last});
+  });
+  const items=[]; let ok=0, i=0;
+  async function worker(){
+    while(i<jobs.length){
+      const j=jobs[i++];
+      try{
+        const r=await getJSON("/public/reputation/myReputation/records?page="+j.page+"&size="+PAGE+
+          "&address="+encodeURIComponent(address)+"&templateId="+encodeURIComponent(j.t),20000);
+        ok++;
+        (r.items||[]).forEach(x=>{
+          const time=Number(x.attestationTime);
+          if(time>0)items.push({time,score:Number(x.score||0),id:String(x.taskId||"")+time});
+        });
+      }catch(e){}
+    }
+  }
+  await Promise.all(Array.from({length:Math.min(6,jobs.length)},worker));
+  if(seq!==checkSeq)return;
+  if(!items.length){fail("The Primus records endpoint did not answer just now — your score above is still live and exact.");return}
+  const seen=new Set(), uniq=items.filter(x=>!seen.has(x.id)&&seen.add(x.id)).sort((a,b)=>b.time-a.time);
+  const latest=uniq[0].time, first=uniq[uniq.length-1].time;
+  const complete=ok===jobs.length;
+  $("day1").textContent=fmtDate(first);
+  $("journeyDays").textContent=fmt(Math.max(0,Math.floor((Date.now()-first)/86400000)))+" days";
+  $("latestAct").textContent=fmtDate(latest);
+  const shown=uniq.slice(0,20);
+  $("actsSub").textContent="Latest "+shown.length+" of "+fmt(records)+" zkTLS proof records, newest first — Day 1 was "+fmtDate(first)+
+    (complete?".":". Some task types did not answer, so dates may update on a recheck.");
+  $("acts").innerHTML=shown.map((x,n)=>`<div class="act"><div class="dot">🛡️</div><div>
+    <div class="t">zkTLS attestation proof${x.time===first?" · 🌱 Day 1":""}</div>
+    <div class="w">${fmtWhen(x.time)}</div></div>
+    <div class="pts">+${fmt(x.score)} pts</div></div>`).join("");
+}
+
+function render(address,rep,ranking,atts,fhe,referral,seq){
   const total=Number(rep.totalScore||0), reputation=Number(rep.reputationScore??rep.score??0),
         ach=Number(rep.achievementScore||0), records=Number(rep.recordSize||0);
   const bd={}; (rep.scoreBreakdown||[]).forEach(x=>bd[x.activityCode]=Number(x.score||0));
@@ -617,7 +798,11 @@ function render(address,rep,ranking,atts,fhe){
     try{await navigator.clipboard.writeText(url);$("shareNote").textContent="✓ Link copied — it opens straight on this wallet's live score."}
     catch{$("shareNote").textContent=url}
   };
+  $("day1").textContent="Loading…";$("journeyDays").textContent="…";$("latestAct").textContent="…";
+  $("actsSub").textContent="Loading your zkTLS activity timeline from Primus…";$("acts").innerHTML="";
+  renderReferral(referral);
   $("dash").classList.add("on");
+  loadActivities(address,atts,records,seq);
 }
 
 /* share card PNG */
